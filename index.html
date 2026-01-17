@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Healthy Lifestyle - Home</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height:1.6; margin:20px; max-width:900px; }
+        header h1 { margin:0 0 10px 0; }
+        .grid { display:flex; gap:20px; flex-wrap:wrap; }
+        .card { border:1px solid #ddd; padding:12px; border-radius:6px; flex:1 1 280px; }
+        img { max-width:100%; height:auto; display:block; border-radius:4px; }
+        table { width:100%; border-collapse:collapse; margin-top:10px; }
+        th, td { border:1px solid #ccc; padding:8px; text-align:center; }
+        form { margin-top:12px; }
+        label { display:block; margin:8px 0 4px; }
+        input[type="text"], input[type="email"], select { width:100%; padding:8px; box-sizing:border-box; }
+        button { margin-top:8px; padding:10px 14px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Healthy Lifestyle</h1>
+        <p>Simple guidance and resources to support better nutrition, regular exercise, and restful sleep.</p>
+    </header>
+
+    <section class="grid">
+        <article class="card">
+            <h2>Nutrition</h2>
+            <p>Balance your plate with vegetables, lean proteins, whole grains, and healthy fats. Small, consistent changes lead to lasting habits.</p>
+            <!-- Save this image to your repository at: images/nutrition.jpg -->
+            <img src="images/nutrition.png" alt="Healthy balanced meal">
+            <h3>Diet & exercise tips</h3>
+            <ul>
+                <li>Eat a variety of colorful vegetables daily.</li>
+                <li>Choose whole grains over refined grains.</li>
+                <li>Include a source of protein with each meal.</li>
+            </ul>
+        </article>
+
+        <article class="card">
+            <h2>Exercise</h2>
+            <p>Aim for a mix of aerobic, strength, and mobility work. Start small and build consistency — 30 minutes most days is a good goal.</p>
+            <!-- Save this image to your repository at: images/exercise.jpg -->
+            <img src="images/exercise.png" alt="Person exercising outdoors">
+            <h3>Quick workout tips</h3>
+            <ul>
+                <li>Warm up 5–10 minutes before intense activity.</li>
+                <li>Include compound strength moves (squats, push-ups).</li>
+                <li>Allow recovery days and prioritize sleep for gains.</li>
+            </ul>
+        </article>
+
+        <article class="card">
+            <h2>Sleep</h2>
+            <p>Consistent sleep schedule and a calm evening routine improve recovery and cognitive function. Aim for 7–9 hours nightly.</p>
+            <!-- Image loaded directly from the web -->
+            <img src="https://www.lifeextension.com/LifeExtension/Wellness/sleep-relaxation/10-benefits-of-getting-enough-sleep/10-benefits-getting-sleep_01.jpg" alt="Restful sleep illustration">
+            <h3>Sleep hygiene</h3>
+            <ul>
+                <li>Limit screens 30–60 minutes before bed.</li>
+                <li>Create a cool, dark, and quiet bedroom.</li>
+                <li>Keep a regular wake/sleep schedule.</li>
+            </ul>
+        </article>
+    </section>
+
+    <section>
+        <h2>Training Plan (Weekly)</h2>
+        <p>Simple 4-week sample plan for beginners.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Activity</th>
+                    <th>Duration / Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Mon</td><td>Cardio (brisk walk or jog)</td><td>30–40 min</td></tr>
+                <tr><td>Tue</td><td>Strength (full-body)</td><td>30–45 min</td></tr>
+                <tr><td>Wed</td><td>Active recovery / Mobility</td><td>20–30 min</td></tr>
+                <tr><td>Thu</td><td>Interval cardio</td><td>20–30 min</td></tr>
+                <tr><td>Fri</td><td>Strength (focus legs/core)</td><td>30–45 min</td></tr>
+                <tr><td>Sat</td><td>Outdoor activity (bike, hike)</td><td>45–60 min</td></tr>
+                <tr><td>Sun</td><td>Rest or gentle yoga</td><td>20–30 min</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Helpful Articles</h2>
+        <ul>
+            <li><a href="https://www.health.harvard.edu/topics/nutrition" target="_blank" rel="noopener">Harvard Health - Nutrition</a></li>
+            <li><a href="https://www.mayoclinic.org/healthy-lifestyle" target="_blank" rel="noopener">Mayo Clinic - Healthy Lifestyle</a></li>
+            <li><a href="https://www.nhs.uk/live-well/exercise/" target="_blank" rel="noopener">NHS - Exercise</a></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Sign up for Health Tips</h2>
+        <form action="#" method="post" aria-label="Newsletter signup">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+            <label for="frequency">Tips frequency</label>
+            <select id="frequency" name="frequency">
+                <option value="weekly">Weekly</option>
+                <option value="biweekly">Bi-weekly</option>
+                <option value="monthly">Monthly</option>
+            </select>
+
+            <label>
+                <input type="checkbox" name="consent" required>
+                I agree to receive health tips by email.
+            </label>
+
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+</body>
+</html>
